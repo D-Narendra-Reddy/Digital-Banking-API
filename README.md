@@ -481,7 +481,7 @@ If money is deducted from sender account but receiver update fails, the entire t
 
 # 👨‍💻 Author
 
-**Nani**
+**Narendra Reddy**
 
 Java Backend Developer
 
